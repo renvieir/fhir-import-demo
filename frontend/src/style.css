@@ -1,0 +1,54 @@
+:root {
+  color: #202b29;
+  background: #f6f8f6;
+  font-family: "Source Sans 3", sans-serif;
+  line-height: 1.5;
+}
+
+body { margin: 0; }
+h1, h2, h3 { line-height: 1.2; }
+h1, h2 { margin: 0; }
+small { display: block; color: #495b55; overflow-wrap: anywhere; }
+button { font: inherit; color: inherit; cursor: pointer; }
+button:focus-visible { outline: 2px solid #125e49; outline-offset: 3px; }
+
+.workspace {
+  width: min(76rem, calc(100% - 2rem));
+  margin: 2rem auto;
+}
+
+.page-header { padding-bottom: 1rem; border-bottom: 2px solid #307460; }
+.columns { display: grid; grid-template-columns: minmax(11rem, 1fr) minmax(0, 3fr); gap: 1.5rem; }
+.columns > section { padding: 1.25rem 0; }
+.details { min-width: 0; }
+.patient-list { display: grid; gap: .4rem; padding: 0; list-style: none; }
+
+.patient-list button {
+  width: 100%;
+  padding: .55rem .8rem;
+  text-align: left;
+  overflow-wrap: anywhere;
+  background: white;
+  border: 1px solid #c7d4cf;
+  border-radius: .25rem;
+}
+
+.patient-list button:hover,
+.patient-list button[aria-pressed="true"] {
+  background: #e0efe8;
+  border-color: #307460;
+}
+
+.demographics { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; }
+.demographics dt { font-weight: 600; }
+.demographics dd { margin: 0; }
+.table-scroll { overflow-x: auto; }
+table { width: 100%; margin-top: 1rem; border-collapse: collapse; background: white; }
+th, td { padding: .6rem; vertical-align: top; text-align: left; border-bottom: 1px solid #d9e2de; }
+thead { background: #e0ece6; }
+.components { padding-left: 1rem; margin: 0; }
+
+@media (max-width: 44rem) {
+  .columns { grid-template-columns: 1fr; gap: 0; }
+  .columns > section + section { border-top: 1px solid #c7d4cf; }
+}
